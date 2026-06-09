@@ -2,3 +2,4 @@
 # firstclub-membership
 # firstclub-membership
 # firstclub-membership
+# firstclub-membership-service
